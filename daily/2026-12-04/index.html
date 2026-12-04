@@ -134,29 +134,30 @@
 </head>
 <body class="min-h-screen flex flex-col">
   <!-- Sticky Top Bar -->
-  <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-slate-200/80">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-3 text-xs">
-      <button id="nav-brand-btn" type="button" class="flex items-center gap-2.5 text-left group focus:outline-none">
-        <span class="brand-logo h-8 transition-transform group-hover:scale-105" role="img" aria-label="准讯 Logo"></span>
-        <span class="hidden sm:inline font-serif-cn font-bold text-sm text-slate-900 tracking-wide">准讯日报</span>
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-5xl mx-auto px-3 sm:px-6 lg:px-8 h-12 sm:h-14 flex items-center justify-between gap-2 sm:gap-3 text-xs">
+      <button id="nav-brand-btn" type="button" class="flex items-center gap-2 sm:gap-2.5 text-left group focus:outline-none shrink-0">
+        <span class="brand-logo h-7 sm:h-8 transition-transform group-hover:scale-105" role="img" aria-label="准讯 Logo"></span>
+        <span class="hidden sm:inline font-serif-cn font-bold text-sm text-slate-900 tracking-wide whitespace-nowrap">准讯日报</span>
       </button>
-      <nav class="inline-flex items-center rounded-full border border-slate-200 bg-white p-0.5 mr-auto" aria-label="切换周报或日报">
-        <a data-zxsw-kind="weekly" href="https://mxiaohh.github.io/zhunxun-weekly/" class="px-3 py-1 rounded-full text-slate-500 hover:text-slate-900 transition-colors">周报</a>
-        <a data-zxsw-kind="daily" aria-current="page" class="px-3 py-1 rounded-full bg-slate-900 text-white font-medium">日报</a>
+      <nav class="inline-flex items-center rounded-full border border-slate-200/90 bg-slate-100/80 p-0.5 mr-auto shrink-0" aria-label="切换周报或日报">
+        <a data-zxsw-kind="weekly" href="https://mxiaohh.github.io/zhunxun-weekly/" class="px-2.5 sm:px-3 py-1 rounded-full text-slate-500 hover:text-slate-900 text-[11px] sm:text-xs leading-none whitespace-nowrap transition-colors">周报</a>
+        <a data-zxsw-kind="daily" aria-current="page" class="px-2.5 sm:px-3 py-1 rounded-full bg-slate-900 text-white text-[11px] sm:text-xs leading-none font-medium whitespace-nowrap">日报</a>
       </nav>
-      <div class="flex items-center gap-2 sm:gap-3">
-        <div class="relative">
-          <button id="zx-font-btn" type="button" aria-haspopup="true" aria-expanded="false" title="调整字号" class="inline-flex items-baseline gap-px px-2.5 py-1 rounded-full border border-slate-200 bg-white hover:border-slate-900 text-slate-700 font-semibold transition-colors"><span class="text-[11px]">A</span><span class="text-[15px] leading-none">A</span><span class="sr-only">调整字号</span></button>
+      <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
+        <div class="relative shrink-0">
+          <button id="zx-font-btn" type="button" aria-haspopup="true" aria-expanded="false" title="调整字号" class="inline-flex items-center justify-center gap-px h-8 sm:h-auto px-2 sm:px-2.5 sm:py-1 rounded-full border border-slate-200 bg-white hover:border-slate-900 text-slate-700 font-semibold whitespace-nowrap transition-colors"><span class="text-[11px]">A</span><span class="text-[14px] sm:text-[15px] leading-none">A</span><span class="sr-only">调整字号</span></button>
           <div id="zx-font-menu" class="hidden absolute right-0 top-full mt-2 z-50 rounded-xl border border-slate-200 bg-white shadow-lg p-2 text-xs whitespace-nowrap">
             <div class="px-1.5 pb-1.5 text-[11px] text-slate-400">字号（周报、日报通用）</div>
             <div class="zx-font-opts flex items-center gap-1"></div>
           </div>
         </div>
-        <button id="top-back-home-btn" type="button" class="hidden items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-900 hover:bg-blue-700 text-white font-medium transition-colors">
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
-          <span>今日快讯</span>
+        <button id="top-back-home-btn" type="button" class="hidden items-center gap-1 sm:gap-1.5 h-8 sm:h-auto px-2.5 sm:px-3 sm:py-1.5 rounded-full bg-slate-900 hover:bg-blue-700 text-white text-[11px] sm:text-xs font-medium whitespace-nowrap shrink-0 transition-colors">
+          <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+          <span class="sm:hidden">返回</span>
+          <span class="hidden sm:inline">今日快讯</span>
         </button>
-        <div class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 text-slate-600 font-mono-num">
+        <div class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 text-slate-600 font-mono-num whitespace-nowrap shrink-0">
           <strong id="read-count-badge" class="text-blue-700 font-bold">0</strong>
           <span>/ <span id="total-count-badge">0</span> 已读</span>
         </div>
@@ -178,8 +179,7 @@
           </div>
         </div>
         <div class="text-[11px] sm:text-xs font-mono-num text-slate-400 sm:text-right leading-relaxed">
-          <div>2026年12月4日 · 星期五 · 第 3 期</div>
-          <a href="https://aihot.news/daily/2026-12-04" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:text-blue-900 font-sans font-medium">AIHOT 第 227 期日报 ↗</a>
+          <div>2026年12月4日 · 星期五</div>
         </div>
       </header>
 
@@ -196,7 +196,7 @@
       </section>
 
       <!-- 分页：领域（全部 / 政治 / 经济 / 军事 / 科技）× 地区（全部 / 国内 / 国际） -->
-      <div id="filter-bar" class="sticky top-14 z-30 -mx-4 sm:-mx-8 px-4 sm:px-8 py-2.5 bg-white/95 backdrop-blur border-b border-slate-200 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+      <div id="filter-bar" class="sticky top-12 sm:top-14 z-30 -mx-4 sm:-mx-8 px-4 sm:px-8 py-2 sm:py-2.5 bg-white/95 backdrop-blur border-b border-slate-200 flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-4">
         <div id="domain-tabs" class="flex items-center gap-1.5 overflow-x-auto whitespace-nowrap -mb-0.5 pb-0.5"></div>
         <div id="region-tabs" class="sm:ml-auto inline-flex self-start rounded-full border border-slate-200 bg-white p-0.5 text-xs"></div>
       </div>
@@ -258,8 +258,6 @@
         <span>2026年12月4日（星期五）</span>
       </div>
       <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
-        <a href="https://aihot.news/" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:underline">AIHOT 信源</a>
-        <span>·</span>
         <span>Wikimedia Commons 实拍图源</span>
         <span>·</span>
         <span title="涉及 Anthropic 的判断请对照原始来源交叉核对">AI 辅助编写（所用模型由 Anthropic 开发）</span>
@@ -1334,8 +1332,13 @@ const ECON = {"date": "2026-12-04", "title": "经济监测 · 2026-12-04 今日�
       { k: 'xl', label: '特大', z: 1.25 }
     ];
     var KEY = 'zhunxun_font_scale';
-    function get() { try { return localStorage.getItem(KEY) || 'md'; } catch (e) { return 'md'; } }
-    function apply(k) {
+    function defaultScale() {
+      return (window.matchMedia && window.matchMedia('(max-width: 639px)').matches) ? 'sm' : 'md';
+    }
+    function get() {
+      try { return localStorage.getItem(KEY) || defaultScale(); } catch (e) { return defaultScale(); }
+    }
+    function apply(k, persist) {
       var L = LEVELS.filter(function (x) { return x.k === k; })[0] || LEVELS[1];
       Array.prototype.forEach.call(document.querySelectorAll('[data-zx-zoom]'), function (el) {
         el.style.zoom = L.z === 1 ? '' : String(L.z);
@@ -1345,9 +1348,9 @@ const ECON = {"date": "2026-12-04", "title": "经济监测 · 2026-12-04 今日�
         b.className = 'px-3 py-1 rounded-full transition-colors ' + (on ? 'bg-slate-900 text-white font-medium' : 'text-slate-600 hover:text-slate-900');
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
-      try { localStorage.setItem(KEY, L.k); } catch (e) {}
+      if (persist) { try { localStorage.setItem(KEY, L.k); } catch (e) {} }
     }
-    window.setFontScale = apply;
+    window.setFontScale = function (k) { apply(k, true); };
     function init() {
       var btn = document.getElementById('zx-font-btn');
       var menu = document.getElementById('zx-font-menu');
@@ -1363,11 +1366,11 @@ const ECON = {"date": "2026-12-04", "title": "经济监测 · 2026-12-04 今日�
         menu.addEventListener('click', function (e) {
           e.stopPropagation();
           var b = e.target.closest('[data-zx-font]');
-          if (b) apply(b.getAttribute('data-zx-font'));
+          if (b) apply(b.getAttribute('data-zx-font'), true);
         });
         document.addEventListener('click', function () { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', 'false'); });
       }
-      apply(get());
+      apply(get(), false);
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
     else init();
@@ -1415,7 +1418,7 @@ const ECON = {"date": "2026-12-04", "title": "经济监测 · 2026-12-04 今日�
    * 1. 刊期清单 —— 唯一需要维护的地方（按时间倒序，最新一期放最前）
    * ================================================================== */
   var ISSUES = [
-    { dir: "2026-11-30", title: "2026-11-23 – 11-29（11月30日刊）", sub: "第 49 期 · 科技·政治·经济·军事深度周刊" }
+    { dir: "2026-11-30", title: "2026-11-23 – 11-29（11月30日刊）", sub: "科技·政治·经济·军事深度周刊" }
   ];
   /* 已隐藏的往期周报（页面目录仍保留在仓库中，如需恢复可移回 ISSUES）：
     { dir: "2026-11-25", title: "2026-11-16 – 11-25（11月25日刊）", sub: "第 47 期 · AI与科技深度周刊" },
@@ -1427,10 +1430,12 @@ const ECON = {"date": "2026-12-04", "title": "经济监测 · 2026-12-04 今日�
 
   // 日报：网站路径 daily/<日期>/，同样按时间倒序
   var DAILIES = [
-    { dir: "2026-12-04", title: "12月4日 · 星期五", sub: "第 3 期 · 10 条要闻 · 7 条快讯 · 政经军研判" },
+    { dir: "2026-12-04", title: "12月4日 · 星期五", sub: "10 条要闻 · 7 条快讯 · 政经军研判" }
+  ];
+  /* 已隐藏的往期日报（页面目录仍保留在仓库中，如需恢复可移回 DAILIES）：
     { dir: "2026-11-29", title: "11月29日 · 星期日", sub: "第 2 期 · 4 条要闻 · 政经军研判" },
     { dir: "2026-11-26", title: "11月26日 · 星期四", sub: "第 1 期 · 12 条要闻 · 4 条快讯" }
-  ];
+  */
 
   /* ==================================================================
    * 2. 路径推导
