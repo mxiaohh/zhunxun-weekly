@@ -353,6 +353,9 @@ const NEWS = [
   {
     id: 4, isTop: false, category: "行业与政策", region: "国际",
     time: "12月11日", source: "Anthropic Blog",
+    imageUrl: "./img/anthropic.webp",
+    imageAlt: "Anthropic 标志",
+    imageCaption: "Anthropic 发布面向防御者的 AI 安全指南系列首篇（图源：Wikimedia Commons）",
     title: "Anthropic 发布防御者安全指南：给出六条「今天就能做」的步骤",
     summary: "Anthropic 发布面向防御者的 AI 安全系列首篇，给出六条当前可执行的防御步骤，包括压缩互联网暴露面、24 小时内修补关键漏洞、启用防钓鱼认证、削减长期权限、部署端点检测和让 AI 智能体读日志。",
     numbers: [
@@ -360,7 +363,7 @@ const NEWS = [
       { num: "31%", label: "漏洞利用在泄露事件中的占比" }
     ],
     body: [
-      `据 ${L("https://www.anthropic.com/news/defenders-advantage", "Anthropic 官方博客")}，这篇文章是面向防御者的 AI 安全系列第一篇，核心观点是：AI 对攻击者和防御者都是加速器，但防御方握有实实在在的优势——他们了解自己的系统，可以用 AI 在任何人利用之前发现并堵住缺口。`,
+      `据 ${L("https://claude.com/blog/giving-defenders-the-advantage-in-the-ai-transition", "Anthropic 官方博客")}，这篇文章是面向防御者的 AI 安全系列第一篇，核心观点是：AI 对攻击者和防御者都是加速器，但防御方握有实实在在的优势——他们了解自己的系统，可以用 AI 在任何人利用之前发现并堵住缺口。`,
       `文章给出的六条可执行步骤包括：减少暴露在互联网上的资产（先查自己在公开扫描索引里的样子，把管理界面、备份平台迁到可信网络）；最快修补面向互联网的系统；启用防钓鱼认证；削减长期权限；部署端点检测与响应（EDR）；以及让 AI 智能体去读日志。文章引用 Verizon 数据泄露报告称，被利用的漏洞如今占泄露事件的 31%，高于上一年的 20%，防御方打补丁的时间窗口正在缩短。`,
       `对任何有 IT 系统的组织来说，这些步骤大多是「收紧现有安全控制」即可完成的基础动作，而非需要新采购的重型方案。需要说明，文中提到的 AI 攻防能力（如其 Mythos 模型在测试中发现零日漏洞）为 Anthropic 自述，具体效果尚待第三方验证。`
     ],
@@ -376,6 +379,9 @@ const NEWS = [
   {
     id: 5, isTop: false, category: "模型发布", region: "国际",
     time: "12月11日", source: "Thinking Machines Lab",
+    imageUrl: "./img/thinking.webp",
+    imageAlt: "Thinking Machines Lab 标志",
+    imageCaption: "Thinking Machines Lab 开源基础模型 Inkling 2 Mini Base（图源：Wikimedia Commons）",
     title: "Thinking Machines 开源基础模型 Inkling 2 Mini Base",
     summary: "Thinking Machines Lab 开源 Inkling 2 Mini Base，这是其聊天模型 Inkling 2 Mini 后训练之前的基础检查点，权重以 Apache 2.0 许可在 Hugging Face 开放，也可在 Tinker 上采样或做微调，供研究者研究模型性格与对齐。",
     numbers: [
@@ -400,6 +406,9 @@ const NEWS = [
   {
     id: 6, isTop: false, category: "产品与应用", region: "国际",
     time: "12月12日", source: "Ado（X）",
+    imageUrl: "./img/claude.webp",
+    imageAlt: "Claude 对话界面",
+    imageCaption: "Anthropic 员工演示 Claude 的后台 computer use 能力（图为 Claude 对话界面截图，图源：Wikimedia Commons）",
     title: "Claude 演示后台操作电脑：在 macOS 后台干活，不抢你的鼠标键盘",
     summary: "Anthropic 员工 Ado Kukic 演示 Claude 的「后台 computer use」能力：在 macOS 15 或更高版本上，Claude 可在后台窗口操作桌面应用，不打扰前台的指针和键盘，并在接触每个新应用前先征询用户同意。",
     numbers: [
@@ -423,6 +432,9 @@ const NEWS = [
   {
     id: 7, isTop: false, category: "研究与论文", region: "国际",
     time: "12月11日", source: "Meta AI Research",
+    imageUrl: "./img/meta.webp",
+    imageAlt: "Meta AI 标志",
+    imageCaption: "Meta 发布 PSIVal 基准，评测智能体长周期达成个人目标的能力（图源：Wikimedia Commons）",
     title: "Meta 发布 PSIVal 基准：衡量 AI 能否在数周至数月里帮你达成个人目标",
     summary: "Meta Superintelligence Labs 发布 PSIVal 评测基准，用动态模拟环境衡量智能体在数周至数月内达成个人目标的能力。首版含 37 个场景，最强模型 Muse Wonder Full 通过率仅 27.6%，单次成本 23 美元。",
     numbers: [
@@ -447,6 +459,9 @@ const NEWS = [
   {
     id: 8, isTop: false, category: "工程与开发", region: "国际",
     time: "12月11日", source: "AMD ROCm Blog",
+    imageUrl: "./img/amd.webp",
+    imageAlt: "AMD 总部大楼",
+    imageCaption: "AMD 用 AI 智能体把 127 个 CUDA 项目移植到 ROCm（图为 AMD 总部，图源：Wikimedia Commons）",
     title: "AMD 用 AI 智能体把 127 个 CUDA 项目移植到 ROCm，合并 38 个 PR",
     summary: "AMD 介绍 MOAT 项目，用 Claude Code、Codex 等 AI 编码智能体驱动 CUDA 到 HIP 的移植。截至 2026 年 11 月 30 日已完成 127 个移植，向上游提交 119 个拉取请求、合并 38 个，并公开可复用的移植技能。",
     numbers: [
