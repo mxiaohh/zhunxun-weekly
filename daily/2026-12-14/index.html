@@ -398,7 +398,7 @@ const BRIEFS = [
     const AUDIO_CONF = { unit: '段', idle: '收听今日播报', allLabel: '从头连播（今日速览 → 逐条详细播报 → 快讯）' };
     const AUDIO_TRACKS = [{ file: '00', num: '00', title: '今日速览 · 全部要闻的标题与导语', meta: '只听这一段，几分钟听完今天' }]
       .concat(NEWS.map(n => ({ file: no(n.id), num: no(n.id), title: n.title, meta: n.category })))
-      .concat(ECON ? [{ file: 'jj', num: '研判', title: '政治 · 经济 · 军事研判简报', meta: '经济监测' }] : [])
+      .concat((ECON && (ECON.sections || []).some(s => s && s.speak)) ? [{ file: 'jj', num: '研判', title: '政治 · 经济 · 军事研判简报', meta: '经济监测' }] : [])
       .concat(BRIEFS.length ? [{ file: 'kx', num: '快讯', title: `快讯 ${BRIEFS.length} 条 · 结束语`, meta: '快讯' }] : []);
 
     const STANCE_STYLE = {
@@ -1240,7 +1240,7 @@ const BRIEFS = [
 
   // 日报：网站路径 daily/<日期>/，同样按时间倒序
   var DAILIES = [
-    { dir: "2026-12-18", title: "12月18日 · 星期五", sub: "10 条要闻 · 9 条快讯 · 政经军本期暂缺" },
+    { dir: "2026-12-18", title: "12月18日 · 星期五", sub: "10 条要闻 · 9 条快讯 · 政经军 12-18 公开站版" },
     { dir: "2026-12-17", title: "12月17日 · 星期四", sub: "10 条要闻 · 6 条快讯 · 政经军研判" },
     { dir: "2026-12-16", title: "12月16日 · 星期三", sub: "11 条要闻 · 10 条快讯 · 政经军 12-16 公开站版" },
     { dir: "2026-12-15", title: "12月15日 · 星期二", sub: "10 条要闻 · 12 条快讯 · 政经军 12-15 公开站版" },
